@@ -18,7 +18,7 @@
   "hero": {
     "eyebrow": "Carrer d'Antoni Gaudí, 5, local 10 · Les Roquetes del Garraf",
     "title": "Mina Art Nails, saló d'ungles a Vilanova",
-    "subtitle": "Mina Art Nails és saló d'ungles a Carrer d'Antoni Gaudí, 5, local 10, a Les Roquetes del Garraf. Atenció directa, sense intermediaris.",
+    "subtitle": "Mina Art Nails és saló d'ungles a Carrer d'Antoni Gaudí, 5, local 10, , a Les Roquetes del Garraf. Atenció directa, sense intermediaris.",
     "ctaPrimary": "Demanar cita",
     "ctaSecondary": "Com arribar-hi",
     "fact1": "Saló d'ungles a Les Roquetes del Garraf",
@@ -154,7 +154,7 @@
     "whatsappCta": "Escriure per WhatsApp"
   },
   "footer": {
-    "tagline": "Saló d'ungles a Carrer d'Antoni Gaudí, 5, local 10, Les Roquetes del Garraf.",
+    "tagline": "Saló d'ungles a Carrer d'Antoni Gaudí, 5, local 10, , Les Roquetes del Garraf.",
     "navTitle": "Seccions",
     "contactTitle": "Contacte",
     "legalTitle": "Informació",
@@ -163,7 +163,7 @@
   },
   "meta": {
     "title": "Mina Art Nails · Mina Art Nails, saló d'ungles a Vilanova · Les Roquetes del Garraf",
-    "description": "Saló d'ungles a Carrer d'Antoni Gaudí, 5, local 10, Les Roquetes del Garraf. Mina Art Nails, amb atenció directa i telèfon de contacte.",
+    "description": "Saló d'ungles a Carrer d'Antoni Gaudí, 5, local 10, , Les Roquetes del Garraf. Mina Art Nails, amb atenció directa i telèfon de contacte.",
     "ogAlt": "Mina Art Nails, saló d'ungles a Les Roquetes del Garraf"
   },
   "brand": {
@@ -188,7 +188,7 @@
     "priceNowLabel": "Amb nosaltres",
     "priceNow": "120 €",
     "priceNowNote": "l'any + IVA",
-    "priceEquiv": "Són 10 € al mes, tot inclòs.",
+    "priceEquiv": "",
     "features": [
       "Tres idiomes: català, castellà i anglès",
       "Preparada per a Google i per als assistents d'IA",
@@ -206,6 +206,6 @@
     "pill": "Què passa amb aquesta web?",
     "foot": "Pagament segur. {terms}. Si no la vols, la retirem quan acabi el període sense cap cost.",
     "termsLabel": "Condicions",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+    "termsHref": "https://websites.datarellie.com/conditions.html"
   }
 }

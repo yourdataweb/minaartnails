@@ -1,6 +1,6 @@
 # Mina Art Nails
 
-> Saló d'ungles a Carrer d'Antoni Gaudí, 5, local 10, Les Roquetes del Garraf. Mina Art Nails, amb atenció directa i telèfon de contacte.
+> Saló d'ungles a Carrer d'Antoni Gaudí, 5, local 10, , Les Roquetes del Garraf. Mina Art Nails, amb atenció directa i telèfon de contacte.
 
 Saló d'ungles · Vilanova i la Geltrú.
 
@@ -48,11 +48,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://minaartnails.vilanovailageltru.info/) — default
-- [Español](https://minaartnails.vilanovailageltru.info/es/)
-- [English](https://minaartnails.vilanovailageltru.info/en/)
+- [Català](https://mina-art-nails.vilanovailageltru.info/) — default
+- [Español](https://mina-art-nails.vilanovailageltru.info/es/)
+- [English](https://mina-art-nails.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://minaartnails.vilanovailageltru.info
-- Sitemap: https://minaartnails.vilanovailageltru.info/sitemap.xml
+- Home: https://mina-art-nails.vilanovailageltru.info
+- Sitemap: https://mina-art-nails.vilanovailageltru.info/sitemap.xml
